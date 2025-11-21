@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор случайных паролей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Генератор случайных паролей</h1>
+        
+        <div class="password-display">
+            <input type="text" id="password" readonly>
+            <button id="copy-btn">Копировать</button>
+        </div>
+
+        <div class="settings">
+            <div class="setting">
+                <label for="length">Длина пароля: <span id="length-value">12</span></label>
+                <input type="range" id="length" min="4" max="32" value="12">
+            </div>
+
+            <div class="setting">
+                <input type="checkbox" id="lowercase" checked>
+                <label for="lowercase">Включить строчные буквы (a-z)</label>
+            </div>
+
+            <div class="setting">
+                <input type="checkbox" id="uppercase" checked>
+                <label for="uppercase">Включить прописные буквы (A-Z)</label>
+            </div>
+
+            <div class="setting">
+                <input type="checkbox" id="numbers" checked>
+                <label for="numbers">Включить цифры (0-9)</label>
+            </div>
+
+            <div class="setting">
+                <input type="checkbox" id="symbols" checked>
+                <label for="symbols">Включить специальные символы (!@#$%^&*()_+~)</label>
+            </div>
+        </div>
+
+        <button id="generate">Сгенерировать пароль</button>
+        
+        <div class="strength-meter">
+            <div class="strength-label">Сложность пароля:</div>
+            <div class="strength-bars">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <div id="strength-text">-</div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
